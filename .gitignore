@@ -1,0 +1,4 @@
+venv/
+.DS_Store
+chest_xray/
+__pycache__/
