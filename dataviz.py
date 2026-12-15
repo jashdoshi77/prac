@@ -16,7 +16,6 @@ print("Positive:", len(positive))
 print("Negative:", len(negative))
 
 plt.hist(positive["AGE"], bins=10, edgecolor="black")
-pda
 
 counts = positive["GENDER"].value_counts()
 plt.bar(counts.index, counts.values)
