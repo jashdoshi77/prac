@@ -1,6 +1,5 @@
 import pandas as pd
 import matplotlib.pyplot as plt
-ffodpfre
 for post in df["Post"]:
     found = 0
     for word in keywords:
